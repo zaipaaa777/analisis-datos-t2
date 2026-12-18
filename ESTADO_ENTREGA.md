@@ -13,6 +13,7 @@
 - [x] KPI # Ausencias: 46.
 - [x] KPI MinutosTarde con filtro de tardanzas: 20,65 min.
 - [x] Segunda página creada y nombrada «Coders en seguimiento».
-- [ ] Tabla de coders, gráfico propio, filtros y texto de hallazgo/recomendación.
+- [x] Tabla de seguimiento creada en la página de coders.
+- [ ] Ajustar columnas, filtro de 3+ ausencias, gráfico propio, filtros y texto de hallazgo/recomendación.
 
 Todos los datos del proyecto son ficticios.
