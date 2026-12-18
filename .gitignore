@@ -1,0 +1,13 @@
+# Temporary Excel / LibreOffice lock files
+~$*
+.~lock.*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
