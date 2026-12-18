@@ -3,7 +3,7 @@
 ## Entregables
 
 - [x] Base de datos en Google Sheets con datos ficticios, KPIs y documentación.
-- [ ] Dashboard en Data Studio/Looker Studio: completar gráficos, filtros y página 2.
+- [ ] Dashboard en Data Studio/Looker Studio: completar gráficos, filtros y entrega.
 
 ## Avance del dashboard
 
@@ -12,5 +12,7 @@
 - [x] KPI % Puntualidad: 60,56 %.
 - [x] KPI # Ausencias: 46.
 - [x] KPI MinutosTarde con filtro de tardanzas: 20,65 min.
+- [x] Segunda página creada y nombrada «Coders en seguimiento».
+- [ ] Tabla de coders, gráfico propio, filtros y texto de hallazgo/recomendación.
 
 Todos los datos del proyecto son ficticios.
